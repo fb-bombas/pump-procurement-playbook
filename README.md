@@ -101,3 +101,19 @@ manufacturer's equipment.
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copy, adapt,
 and redistribute with attribution to **FB Bombas**.
+
+
+---
+
+## More from the FB Bombas open knowledge base
+
+All knowledge-base sites are hosted on GitHub Pages and licensed under
+CC BY 4.0 (or CC BY-ND 4.0 for the manuals mirror).
+
+- [`pump-engineering-handbook`](https://fb-bombas.github.io/pump-engineering-handbook/) — Open knowledge base on industrial pumping fundamentals — centrifugal, gear, thermal-oil, fire-fighting
+- [`nfpa20-fire-pump-checklist`](https://fb-bombas.github.io/nfpa20-fire-pump-checklist/) — 47-item NFPA-20 / NBR-16704 fire-pump compliance checklist
+- [`pump-glossary-multilang`](https://fb-bombas.github.io/pump-glossary-multilang/) — Trilingual pump glossary — PT / EN / ES with gotchas and standard references
+- [`latam-pump-buyers-guide`](https://fb-bombas.github.io/latam-pump-buyers-guide/) — Country-by-country LATAM procurement guide — Brazil, Mexico, Argentina, Chile, Colombia, Peru
+- [`fb-bombas-technical-manuals`](https://fb-bombas.github.io/fb-bombas-technical-manuals/) — Official FB Bombas technical manuals (PDF) — FBCN, FBE, FBEI, FBOT
+
+Canonical FB Bombas: [www.fbbombas.com.br](https://www.fbbombas.com.br) · [Manuais técnicos](https://www.fbbombas.com.br/manuais-tecnicos)
