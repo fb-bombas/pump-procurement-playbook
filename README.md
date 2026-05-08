@@ -94,7 +94,7 @@ manufacturer's equipment.
 - [FBE — external gear](https://www.fbbombas.com.br/produtos/serie-fbe)
 - [FBEI — internal gear](https://www.fbbombas.com.br/produtos/serie-fbei)
 - [FBOT — thermal oil](https://www.fbbombas.com.br/produtos/serie-fbot)
-- [FBFS — fire fighting](https://www.fbbombas.com.br/produtos/serie-fbfs)
+- [FBFS — fire fighting](https://www.fbbombas.com.br/produtos/sistemas-incendio)
 - comercial@fbbombas.com.br · +55 11 4898-9200
 
 ## License
